@@ -1,0 +1,92 @@
+{
+  "settings": {
+    "QUICK": false,
+    "K_LIST": [
+      512,
+      256,
+      128,
+      64,
+      32,
+      16,
+      8,
+      4,
+      2
+    ],
+    "CV_K": [
+      512,
+      256,
+      128,
+      64,
+      32,
+      16,
+      8,
+      4,
+      2
+    ],
+    "SUP_CV_K": [
+      128,
+      32,
+      8
+    ],
+    "LOGO_K": [
+      128,
+      32,
+      8
+    ],
+    "methods": [
+      "PCA",
+      "SHAP",
+      "Random",
+      "MI",
+      "XGBgain",
+      "L1"
+    ],
+    "classifiers": [
+      "LR",
+      "RF",
+      "SVM",
+      "XGB"
+    ],
+    "cv_repeats": 5,
+    "random_repeats": 5,
+    "n_null": 50,
+    "n_trees": 300
+  },
+  "data": {
+    "usable": 9889,
+    "drone": 606,
+    "noise": 9283
+  },
+  "full_1024_F1": {
+    "LR": 0.899,
+    "RF": 0.889,
+    "SVM": 0.889,
+    "XGB": 0.92
+  },
+  "kendall_W": {
+    "all": 0.263,
+    "top20": 0.467
+  },
+  "pca32": {
+    "cum_var": 86.3,
+    "spearman": 0.223,
+    "p": 0.221
+  },
+  "environment": {
+    "OS": "Darwin 25.3.0 (arm64)",
+    "CPU": "Apple M2",
+    "논리 코어 수": 8,
+    "메모리(GB)": 16.0,
+    "스레드 설정": "RF·XGB n_jobs=-1 (모든 코어), 시간 측정은 단일 프로세스",
+    "Python": "3.11.14",
+    "numpy": "2.3.2",
+    "pandas": "2.3.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.0.5",
+    "shap": "0.51.0",
+    "tensorflow": "2.21.0",
+    "tensorflow-hub": "0.16.1",
+    "matplotlib": "3.10.8"
+  }
+}

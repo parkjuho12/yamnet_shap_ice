@@ -1,0 +1,16 @@
+﻿항목,값
+OS,Darwin 25.3.0 (arm64)
+CPU,Apple M2
+논리 코어 수,8
+메모리(GB),16.0
+스레드 설정,"RF·XGB n_jobs=-1 (모든 코어), 시간 측정은 단일 프로세스"
+Python,3.11.14
+numpy,2.3.2
+pandas,2.3.2
+scipy,1.17.1
+scikit-learn,1.8.0
+xgboost,3.0.5
+shap,0.51.0
+tensorflow,2.21.0
+tensorflow-hub,0.16.1
+matplotlib,3.10.8

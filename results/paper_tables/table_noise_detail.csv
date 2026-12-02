@@ -1,0 +1,56 @@
+﻿대분류,세부,개수
+동물,cat,173
+동물,cow,182
+동물,crow,186
+동물,dog,176
+동물,frog,200
+동물,hen,190
+동물,insects,193
+동물,pig,180
+동물,rooster,145
+동물,sheep,199
+배경 소음,doing_the_dishes,20
+배경 소음,exercise_bike,13
+배경 소음,pink_noise,12
+배경 소음,running_tap,13
+배경 소음,white_noise,12
+사람(비음성),breathing,170
+사람(비음성),brushing_teeth,194
+사람(비음성),clapping,194
+사람(비음성),coughing,135
+사람(비음성),crying_baby,197
+사람(비음성),drinking_sipping,167
+사람(비음성),footsteps,191
+사람(비음성),laughing,183
+사람(비음성),sneezing,135
+사람(비음성),snoring,198
+실내·생활,can_opening,145
+실내·생활,clock_alarm,192
+실내·생활,clock_tick,200
+실내·생활,door_wood_creaks,182
+실내·생활,door_wood_knock,135
+실내·생활,glass_breaking,109
+실내·생활,keyboard_typing,197
+실내·생활,mouse_click,173
+실내·생활,vacuum_cleaner,200
+실내·생활,washing_machine,199
+실외·도시,airplane,200
+실외·도시,car_horn,160
+실외·도시,chainsaw,200
+실외·도시,church_bells,200
+실외·도시,engine,192
+실외·도시,fireworks,199
+실외·도시,hand_saw,197
+실외·도시,helicopter,196
+실외·도시,siren,195
+실외·도시,train,200
+자연·물,chirping_birds,200
+자연·물,crackling_fire,196
+자연·물,crickets,200
+자연·물,pouring_water,189
+자연·물,rain,200
+자연·물,sea_waves,199
+자연·물,thunderstorm,200
+자연·물,toilet_flush,199
+자연·물,water_drops,171
+자연·물,wind,200
